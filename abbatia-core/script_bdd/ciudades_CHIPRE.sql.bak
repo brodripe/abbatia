@@ -1,0 +1,1 @@
+INSERT INTO `region_ciudades` (`REGIONID`,`NOMBRE`,`TEMPORAL`) VALUES ('66','Episkopi','REINO DE CHIPRE'); 
